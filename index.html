@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cafe Generalen i Ravnedalen, Kristiansand. Burgere, vafler, konserter, quiz, bingo og bordbooking i byens vakreste kulturpark.">
+    <title>Cafe Generalen | Ravnedalens lille røde hus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Cafe Generalen hjem">
+        <span class="brand-mark">CG</span>
+        <span>
+          <strong>Cafe Generalen</strong>
+          <small>Ravnedalen, Kristiansand</small>
+        </span>
+      </a>
+
+      <button class="icon-button nav-toggle" type="button" aria-label="Åpne meny" aria-expanded="false" data-nav-toggle>
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#meny">Meny</a>
+        <a href="#program">Program</a>
+        <a href="#selskap">Selskap</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <a class="header-cta" href="tel:+4738090791">
+        <i data-lucide="phone"></i>
+        Ring bord
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="assets/ravnedalen-cafe.jpg" alt="Cafe Generalen i Ravnedalen" class="hero-image">
+        <div class="hero-scrim"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Sesongen 2026 er i gang</p>
+          <h1 id="hero-title">Cafe Generalen</h1>
+          <p class="hero-copy">Det lille røde huset i Ravnedalen: berømte burgere, gamle vaffeltradisjoner og sommerkvelder med konserter, quiz og bingo under trekronene.</p>
+          <div class="hero-actions" aria-label="Viktige handlinger">
+            <a class="button primary" href="tel:+4738090791">
+              <i data-lucide="phone-call"></i>
+              Ring og reserver
+            </a>
+            <a class="button secondary" href="mailto:booking@cafegeneralen.no">
+              <i data-lucide="mail"></i>
+              Send booking
+            </a>
+            <a class="button glass" href="https://www.google.com/maps/search/?api=1&query=Ravnedalsveien%2034%2C%204616%20Kristiansand" target="_blank" rel="noreferrer">
+              <i data-lucide="map-pin"></i>
+              Veibeskrivelse
+            </a>
+          </div>
+        </div>
+        <div class="hero-status" aria-label="Apningstider">
+          <span>Åpent tir-lør 12-19</span>
+          <span>Søn 12-18</span>
+          <span>Man stengt</span>
+        </div>
+      </section>
+
+      <section class="quick-strip" aria-label="Hurtiginfo">
+        <a href="tel:+4738090791">
+          <i data-lucide="phone"></i>
+          38 09 07 91
+        </a>
+        <a href="mailto:booking@cafegeneralen.no">
+          <i data-lucide="mail"></i>
+          booking@cafegeneralen.no
+        </a>
+        <a href="https://www.facebook.com/cafegeneralen" target="_blank" rel="noreferrer">
+          <i data-lucide="facebook"></i>
+          13k+ følgere
+        </a>
+        <span>
+          <i data-lucide="star"></i>
+          4,5 fra 545+ Google-anmeldelser
+        </span>
+      </section>
+
+      <section class="section intro-section" aria-labelledby="intro-title">
+        <div class="section-heading">
+          <p class="eyebrow">Restaurant + kulturscene</p>
+          <h2 id="intro-title">Der turstien blir til middag, og middag blir til en kveld du husker.</h2>
+        </div>
+        <div class="intro-grid">
+          <article class="feature-panel red-panel">
+            <i data-lucide="utensils"></i>
+            <h3>Byens parkburger</h3>
+            <p>Cafe Generalen er kjent for smakfulle burgere, lette retter, barnemeny og alternativer for vegetarianere.</p>
+          </article>
+          <article class="feature-panel green-panel">
+            <i data-lucide="music-2"></i>
+            <h3>Sommerens scene</h3>
+            <p>Konserter, quiz og bingo fyller juni, juli og august med lavterskel kultur i nydelige omgivelser.</p>
+          </article>
+          <article class="feature-panel gold-panel">
+            <i data-lucide="party-popper"></i>
+            <h3>Selskap i dalen</h3>
+            <p>Sommerfest, bursdag, vennefest eller lukket arrangement? Huset og parken gjør jobben halve kvelden.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section" id="meny" aria-labelledby="menu-title">
+        <div class="split-media">
+          <img src="assets/cafe-huset.jpg" alt="Det røde huset Cafe Generalen">
+        </div>
+        <div class="split-copy">
+          <p class="eyebrow">Menyen</p>
+          <h2 id="menu-title">Mett etter turen. Klar for encore.</h2>
+          <p>Stopp inn etter Baneheia, badeturen eller utsiktspunktet og få mat som passer en parkdag: burgere, suppe, salater, barnemeny, vafler og noe godt i glasset.</p>
+          <div class="menu-tabs" role="tablist" aria-label="Menyvalg">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="burgere">Burgere</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="lett">Lett</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="familie">Familie</button>
+          </div>
+          <div class="menu-list" data-tab-panel="burgere">
+            <div>
+              <strong>Generalens burgere</strong>
+              <span>Hjemmelaget, mettende og servert med pommes frites.</span>
+            </div>
+            <div>
+              <strong>Vegetarburger</strong>
+              <span>Et grønt alternativ for deg som vil ha parkmat med trøkk.</span>
+            </div>
+          </div>
+          <div class="menu-list hidden" data-tab-panel="lett">
+            <div>
+              <strong>Dagens suppe</strong>
+              <span>Spør servitøren om dagens varme skål.</span>
+            </div>
+            <div>
+              <strong>Salater og snacks</strong>
+              <span>For lunsj, deling eller en rask pause mellom aktivitetene.</span>
+            </div>
+          </div>
+          <div class="menu-list hidden" data-tab-panel="familie">
+            <div>
+              <strong>Barnemeny</strong>
+              <span>Enkel, trygg og praktisk når hele gjengen skal spise.</span>
+            </div>
+            <div>
+              <strong>Vafler</strong>
+              <span>Tradisjonelle vafler etter turen rundt Ravnedalen.</span>
+            </div>
+          </div>
+          <a class="text-link" href="https://www.cafegeneralen.no/meny-2/" target="_blank" rel="noreferrer">
+            Se offisiell meny
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </section>
+
+      <section class="section program-section" id="program" aria-labelledby="program-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Program 2026</p>
+          <h2 id="program-title">Sommeren har satt av bord.</h2>
+        </div>
+
+        <div class="program-layout">
+          <div class="poster-frame">
+            <img src="assets/program-2026.jpg" alt="Programplakat for Cafe Generalen 2026">
+          </div>
+          <div class="event-board">
+            <div class="event-controls" aria-label="Filtrer program">
+              <button class="filter is-active" type="button" data-filter="all">Alle</button>
+              <button class="filter" type="button" data-filter="quiz">Quiz</button>
+              <button class="filter" type="button" data-filter="konsert">Konsert</button>
+              <button class="filter" type="button" data-filter="bingo">Bingo</button>
+            </div>
+            <div class="events" data-events>
+              <article class="event" data-type="quiz">
+                <time datetime="2026-06-02">02.06</time>
+                <strong>Quiz med Glenn</strong>
+                <span>Sommerens faste tirsdagsrituale.</span>
+              </article>
+              <article class="event" data-type="bingo">
+                <time datetime="2026-06-11">11.06</time>
+                <strong>Bingokongen</strong>
+                <span>Festlig kveld med bordbestilling fra 17.00.</span>
+              </article>
+              <article class="event" data-type="konsert">
+                <time datetime="2026-06-19">19.06</time>
+                <strong>These are the days</strong>
+                <span>Van Morrison Tribute.</span>
+              </article>
+              <article class="event" data-type="konsert">
+                <time datetime="2026-07-03">03.07</time>
+                <strong>dePresno</strong>
+                <span>Konsertkveld i Ravnedalen.</span>
+              </article>
+              <article class="event" data-type="konsert">
+                <time datetime="2026-07-24">24.07</time>
+                <strong>Jim Stark</strong>
+                <span>Sommerkonsert med spisebord for gjester.</span>
+              </article>
+              <article class="event" data-type="konsert">
+                <time datetime="2026-08-14">14.08</time>
+                <strong>Thom Hell</strong>
+                <span>En av augustkveldene du bør sikre tidlig.</span>
+              </article>
+            </div>
+            <p class="program-note">På konserter kan spisebord bestilles mellom 18.00 og 19.30. På bingo og quiz mellom 17.00 og 18.30. Matservering til 20.00.</p>
+            <a class="button primary slim" href="https://www.cafegeneralen.no/aktuelt/program-2025/" target="_blank" rel="noreferrer">
+              <i data-lucide="calendar-days"></i>
+              Hele programmet
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band gallery-band" aria-label="Stemning fra Generalen">
+        <img src="assets/meny-card.png" alt="Menybilde fra Cafe Generalen">
+        <img src="assets/quiz.webp" alt="Quiz på Cafe Generalen">
+        <img src="assets/bingo.jpg" alt="Bingo på Cafe Generalen">
+      </section>
+
+      <section class="section party-section" id="selskap" aria-labelledby="party-title">
+        <div class="party-copy">
+          <p class="eyebrow">Private arrangementer</p>
+          <h2 id="party-title">Gi gjestene en kveld som føles mer Ravnedalen enn konferanserom.</h2>
+          <p>Generalen tar imot lukkede selskaper for sommerfest, bursdag, vennefest og andre anledninger. Det er få steder i Kristiansand som gir deg park, scene, mat og uteservering i samme pakke.</p>
+        </div>
+        <div class="capacity">
+          <div>
+            <strong>250+</strong>
+            <span>sitteplasser ute</span>
+          </div>
+          <div>
+            <strong>30</strong>
+            <span>plasser inne</span>
+          </div>
+          <div>
+            <strong>18</strong>
+            <span>år med burger-rykte</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="kontakt" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="contact-title">Bestill bord for i kveld? Ring.</h2>
+          <p>Samme-dags reservasjoner tas på telefon. For andre bookinghenvendelser kan du sende e-post.</p>
+          <div class="contact-actions">
+            <a class="button primary" href="tel:+4738090791">
+              <i data-lucide="phone-call"></i>
+              38 09 07 91
+            </a>
+            <a class="button secondary" href="mailto:booking@cafegeneralen.no">
+              <i data-lucide="mail"></i>
+              booking@cafegeneralen.no
+            </a>
+          </div>
+        </div>
+        <div class="address-card">
+          <h3>Finn oss</h3>
+          <p>Ravnedalsveien 34<br>4616 Kristiansand</p>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Ravnedalsveien%2034%2C%204616%20Kristiansand" target="_blank" rel="noreferrer">
+            Åpne kart
+            <i data-lucide="map"></i>
+          </a>
+          <div class="hours">
+            <span>Mandag</span><strong>Stengt</strong>
+            <span>Tir-lør</span><strong>12-19</strong>
+            <span>Søndag</span><strong>12-18</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Cafe Generalen concept landingpage</span>
+      <span>Basert på offentlig info fra Cafe Generalen og Visit Norway, hentet 08.05.2026.</span>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
